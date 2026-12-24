@@ -85,6 +85,7 @@ This list organizes code benchmarks by primary capability and software-engineeri
 
 ### Program Repair, Testing & Debugging
 
+- **gpuemu-corpus** (2026): [The Correctness Illusion in LLM-Generated GPU Kernels](https://arxiv.org/abs/2606.20128) - `task: GPU kernel correctness checking` - `granularity: Function` - `interaction: Single-turn` - `evaluation: Execution` - [Github](https://github.com/skelf-labs/gpuemu-corpus) [![Stars](https://img.shields.io/github/stars/skelf-labs/gpuemu-corpus?style=social&label=Stars)](https://github.com/skelf-labs/gpuemu-corpus)
 - **RepoExploreBench** (2026): [Planning to Explore: Curiosity-Driven Planning for LLM Test Generation](https://arxiv.org/abs/2604.05159) - `task: Iterative test generation` - `granularity: Repository` - `interaction: Agentic` - `evaluation: Unit Tests / Execution`
 - **CI-Repair-Bench** (2026): [CI-Repair-Bench: A Repository-Aware Benchmark for Automated Patch Validation via CI Workflows](https://arxiv.org/abs/2604.27148) - `task: CI failure diagnosis and repair` - `granularity: Repository / Workflow` - `interaction: Agentic` - `evaluation: CI / Execution`
 - **ArkEval** (2026): [ArkEval: Benchmarking and Evaluating Automated CodeRepair for ArkTS](https://arxiv.org/abs/2602.08866) - `task: ArkTS automated program repair` - `granularity: Project / Repository` - `interaction: Single-turn / Agentic` - `evaluation: Unit Tests / Execution`
